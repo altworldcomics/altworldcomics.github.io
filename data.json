@@ -107,6 +107,18 @@
   },
   "store": [
     {
+      "id": "scarlett-fire-1",
+      "title": "Scarlett Fire #1",
+      "type": "comic",
+      "collection": "Originals",
+      "genre": "Superhero / Supernatural",
+      "status": "Out Now",
+      "image": "images/scarlett-fire-1.jpg",
+      "description": "Born of fire, forged by loss, and driven by justice, Carol Martin discovers her destiny as the Avatar of Fire.",
+      "detailUrl": "comics/scarlett-fire/issue-1/",
+      "link": "https://www.amazon.com/dp/B0HTKK9T6S"
+    },
+    {
       "id": "baia",
       "title": "Baia: The Warrior of Altai",
       "type": "book",
@@ -225,6 +237,10 @@
     "instagram": "https://www.instagram.com/altworldcomics/"
   },
   "gallery": [
+    {
+      "title": "Scarlett Fire #1 — Cover",
+      "image": "images/scarlett-fire-1.jpg"
+    },
     {
       "title": "Ashka — Chronicles of Ankhara",
       "image": "images/ashka-by-catarium.png",
