@@ -23,4 +23,4 @@
 .latest-group+.latest-group{margin-top:32px}.latest-group h3{font-size:19px;margin:0 0 14px;font-weight:650}.latest-group .covers{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.latest-group .publication img{aspect-ratio:2/3;object-fit:contain}@media(max-width:650px){.latest-group .covers{gap:12px}.latest-group .publication strong{font-size:12px}}
 
 /* Compact latest release covers, aligned in three equal columns */
-.latest-group .publication{width:100%;max-width:250px;justify-self:center}.latest-group .covers{gap:24px}@media(max-width:650px){.latest-group .covers{gap:12px}}
+.latest-group .publication{width:100%;max-width:210px;justify-self:center}.latest-group .covers{gap:24px}@media(max-width:650px){.latest-group .covers{gap:12px}}
