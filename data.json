@@ -107,6 +107,18 @@
   },
   "store": [
     {
+      "id": "feline-city-1",
+      "title": "Feline City #1: Origins",
+      "type": "comic",
+      "collection": "Originals",
+      "genre": "Crime / Noir / Mystery",
+      "status": "Out Now",
+      "image": "images/feline-city-01-origins.jpg",
+      "description": "Four original noir stories unfold in a 1940s-inspired metropolis inhabited by anthropomorphic felines, where crime, corruption and secrets lurk behind every corner.",
+      "detailUrl": "comics/feline-city/issue-1/",
+      "link": "https://www.amazon.com/dp/B0HTK8199T"
+    },
+    {
       "id": "scarlett-fire-1",
       "title": "Scarlett Fire #1",
       "type": "comic",
