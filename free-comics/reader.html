@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comic Reader | AltWorld Comics</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="reader.css">
+<script src="reader.js" defer></script>
+</head>
+<body>
+<div class="reader" id="reader">
+<header class="reader-header">
+<a class="back" href="./" aria-label="Back to Free Comics">← <span>Free Comics</span></a>
+<div class="heading"><span class="publisher">ALTWORLD COMICS</span><h1 id="title">Comic Reader</h1></div>
+<div class="tools" id="tools" hidden>
+<button id="spread" type="button" aria-pressed="false" title="Toggle two-page view">2 pages</button>
+<button id="zoom-out" type="button" aria-label="Zoom out" title="Zoom out">−</button>
+<button id="fit" type="button" title="Reset zoom">Fit</button>
+<button id="zoom-in" type="button" aria-label="Zoom in" title="Zoom in">+</button>
+<button id="fullscreen" type="button" title="Toggle fullscreen">Full screen</button>
+</div>
+</header>
+<main id="stage" class="stage" tabindex="0" aria-label="Comic pages">
+<p id="message" role="status">Loading comic…</p>
+<div id="pages" class="pages" hidden></div>
+</main>
+<footer class="reader-footer" id="controls" hidden>
+<div class="pager">
+<button id="previous" type="button" aria-label="Previous page">← <span>Previous</span></button>
+<div class="position"><label for="jump">Page</label><select id="jump" aria-label="Go to page"></select><span id="total"></span><span id="position" class="sr-only" aria-live="polite"></span></div>
+<button id="next" type="button" aria-label="Next page"><span>Next</span> →</button>
+</div>
+<progress id="progress" max="1" value="0" aria-label="Reading progress"></progress>
+<div class="extras"><a id="pdf" hidden download>Download PDF</a><a id="series" hidden>Explore the main series →</a></div>
+</footer>
+</div>
+</body></html>

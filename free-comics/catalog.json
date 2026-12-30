@@ -1,0 +1,24 @@
+{
+  "comics": [
+    {
+      "id": "feline-city-christmas",
+      "title": "Feline City: Scratch in the Christmas",
+      "edition": "Holiday Special 2026",
+      "genre": "Crime / Noir / Mystery",
+      "status": "coming-soon",
+      "seriesArt": "../images/feline-city-01-origins.jpg",
+      "seriesUrl": "../comics/feline-city/issue-1/",
+      "pages": []
+    },
+    {
+      "id": "scarlett-fire-holiday",
+      "title": "Scarlett Fire: Holiday Special",
+      "edition": "Holiday Special 2026",
+      "genre": "Superhero / Supernatural",
+      "status": "coming-soon",
+      "seriesArt": "../images/scarlett-fire-1.jpg",
+      "seriesUrl": "../comics/scarlett-fire/issue-1/",
+      "pages": []
+    }
+  ]
+}
