@@ -23,3 +23,5 @@ Example fields:
   "seriesUrl": "../comics/example/"
 }
 ```
+
+For SEO when a new title is published: add a static title page at `free-comics/<issue-id>/index.html` with its own title, description, canonical URL and reader link; set `detailUrl` in the catalogue; refresh the static cards in `free-comics/index.html` and the homepage fallback; add the title URL to `sitemap.xml`. Keep the shared interactive reader noindex and preserve the reading counter.

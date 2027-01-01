@@ -30,6 +30,7 @@ function card(comic) {
   const actions = element('div', 'free-actions');
   if (ready) {
     actions.append(link('Read online →', 'reader.html?comic=' + encodeURIComponent(comic.id), 'free-button primary'));
+    if (comic.detailUrl) actions.append(link('Comic details', comic.detailUrl, 'series-link'));
     if (comic.pdf) { const download = link('Download PDF', comic.pdf, 'free-button'); download.download = ''; actions.append(download); }
   } else if (comic.seriesUrl) {
     actions.append(link('Explore the main series →', comic.seriesUrl, 'series-link'));
@@ -44,4 +45,4 @@ fetch('catalog.json', {cache: 'no-cache'}).then(r => {
 }).then(data => {
   list.replaceChildren(...data.comics.map(card));
   if (!data.comics.length) list.append(element('p', 'subtle', 'Free comics are coming soon.'));
-}).catch(() => { list.replaceChildren(element('p', 'subtle', 'The catalogue could not load. Please refresh to try again.')); });
+}).catch(() => { if (!list.querySelector('.free-card')) list.replaceChildren(element('p', 'subtle', 'The catalogue could not load. Please refresh to try again.')); });

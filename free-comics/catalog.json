@@ -29,7 +29,8 @@
         "issues/feline-city-christmas/17.webp"
       ],
       "cover": "issues/feline-city-christmas/00.webp",
-      "description": "Every Christmas, a Santa Claws is murdered. Commissioner Marcus Stripes follows a missing gift into a five-year mystery in this free noir holiday special."
+      "description": "Every Christmas, a Santa Claws is murdered. Commissioner Marcus Stripes follows a missing gift into a five-year mystery in this free noir holiday special.",
+      "detailUrl": "feline-city-christmas/"
     },
     {
       "id": "scarlett-fire-christmas",
@@ -56,7 +57,8 @@
         "issues/scarlett-fire-christmas/13.webp"
       ],
       "cover": "issues/scarlett-fire-christmas/00.webp",
-      "description": "When the mischievous Jack Frost threatens to plunge Frosthaven into a new Ice Age, Scarlett Fire must save Christmas and confront a chilling warning about an ancient enemy."
+      "description": "When the mischievous Jack Frost threatens to plunge Frosthaven into a new Ice Age, Scarlett Fire must save Christmas and confront a chilling warning about an ancient enemy.",
+      "detailUrl": "scarlett-fire-christmas/"
     }
   ]
 }
