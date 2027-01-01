@@ -5,6 +5,25 @@ const mobile = matchMedia('(max-width: 700px)');
 const id = new URLSearchParams(location.search).get('comic');
 let comic, index = 0, zoom = 1, spread = false, start = null;
 let renderVersion = 0;
+let readingCountStarted = false;
+// Record one successful reader opening for the published issue, never page turns.
+function countReading() {
+  if (readingCountStarted) return;
+  readingCountStarted = true;
+  const analytics = document.createElement('script');
+  analytics.async = true;
+  analytics.src = 'https://gc.zgo.at/count.js';
+  analytics.setAttribute('data-goatcounter', 'https://altworldcomics.goatcounter.com/count');
+  analytics.setAttribute('data-goatcounter-settings', JSON.stringify({no_onload:true,no_events:true}));
+  analytics.addEventListener('load', () => {
+    if (typeof window.goatcounter?.count !== 'function') return;
+    window.goatcounter.count({
+      path: '/free-comics/reader.html?comic=' + encodeURIComponent(comic.id),
+      title: comic.title
+    });
+  }, {once:true});
+  document.head.append(analytics);
+}
 const storageKey = () => 'altworld-reader:' + comic.id;
 const number = v => Number.isInteger(v) && v >= 0 ? v : 0;
 function remembered() { try { return number(Number(localStorage.getItem(storageKey()))); } catch { return 0; } }
@@ -41,7 +60,7 @@ function render() {
     const img = document.createElement('img');
     img.alt = comic.title + ' — page ' + (n + 1);
     // Size the image immediately, then adjust to its natural aspect ratio.
-    img.addEventListener('load', () => { if (version === renderVersion) resize(); });
+    img.addEventListener('load', () => { if (version === renderVersion) { resize(); countReading(); } });
     img.addEventListener('error', () => {
       if (version !== renderVersion) return;
       const error = document.createElement('div');
