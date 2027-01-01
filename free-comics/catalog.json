@@ -32,14 +32,31 @@
       "description": "Every Christmas, a Santa Claws is murdered. Commissioner Marcus Stripes follows a missing gift into a five-year mystery in this free noir holiday special."
     },
     {
-      "id": "scarlett-fire-holiday",
-      "title": "Scarlett Fire: Holiday Special",
-      "edition": "Holiday Special 2026",
+      "id": "scarlett-fire-christmas",
+      "title": "Scarlett Fire: A Frosty Christmas",
+      "edition": "Holiday Special 2027",
       "genre": "Superhero / Supernatural",
-      "status": "coming-soon",
+      "status": "published",
       "seriesArt": "../images/scarlett-fire-1.jpg",
       "seriesUrl": "../comics/scarlett-fire/issue-1/",
-      "pages": []
+      "pages": [
+        "issues/scarlett-fire-christmas/00.webp",
+        "issues/scarlett-fire-christmas/01.webp",
+        "issues/scarlett-fire-christmas/02.webp",
+        "issues/scarlett-fire-christmas/03.webp",
+        "issues/scarlett-fire-christmas/04.webp",
+        "issues/scarlett-fire-christmas/05.webp",
+        "issues/scarlett-fire-christmas/06.webp",
+        "issues/scarlett-fire-christmas/07.webp",
+        "issues/scarlett-fire-christmas/08.webp",
+        "issues/scarlett-fire-christmas/09.webp",
+        "issues/scarlett-fire-christmas/10.webp",
+        "issues/scarlett-fire-christmas/11.webp",
+        "issues/scarlett-fire-christmas/12.webp",
+        "issues/scarlett-fire-christmas/13.webp"
+      ],
+      "cover": "issues/scarlett-fire-christmas/00.webp",
+      "description": "When the mischievous Jack Frost threatens to plunge Frosthaven into a new Ice Age, Scarlett Fire must save Christmas and confront a chilling warning about an ancient enemy."
     }
   ]
 }
