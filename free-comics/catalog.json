@@ -3,12 +3,33 @@
     {
       "id": "feline-city-christmas",
       "title": "Feline City: Scratch in the Christmas",
-      "edition": "Holiday Special 2026",
+      "edition": "Holiday Special 2027",
       "genre": "Crime / Noir / Mystery",
-      "status": "coming-soon",
+      "status": "published",
       "seriesArt": "../images/feline-city-01-origins.jpg",
       "seriesUrl": "../comics/feline-city/issue-1/",
-      "pages": []
+      "pages": [
+        "issues/feline-city-christmas/00.webp",
+        "issues/feline-city-christmas/01.webp",
+        "issues/feline-city-christmas/02.webp",
+        "issues/feline-city-christmas/03.webp",
+        "issues/feline-city-christmas/04.webp",
+        "issues/feline-city-christmas/05.webp",
+        "issues/feline-city-christmas/06.webp",
+        "issues/feline-city-christmas/07.webp",
+        "issues/feline-city-christmas/08.webp",
+        "issues/feline-city-christmas/09.webp",
+        "issues/feline-city-christmas/10.webp",
+        "issues/feline-city-christmas/11.webp",
+        "issues/feline-city-christmas/12.webp",
+        "issues/feline-city-christmas/13.webp",
+        "issues/feline-city-christmas/14.webp",
+        "issues/feline-city-christmas/15.webp",
+        "issues/feline-city-christmas/16.webp",
+        "issues/feline-city-christmas/17.webp"
+      ],
+      "cover": "issues/feline-city-christmas/00.webp",
+      "description": "Every Christmas, a Santa Claws is murdered. Commissioner Marcus Stripes follows a missing gift into a five-year mystery in this free noir holiday special."
     },
     {
       "id": "scarlett-fire-holiday",
